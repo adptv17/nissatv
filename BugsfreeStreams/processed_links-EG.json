@@ -1,0 +1,1134 @@
+{
+  "http://media.islamexplained.com:1935/live/_definst_mp4:ahme.stream/playlist.m3u8": {
+    "last_checked": 1764118756.7196398,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8": {
+    "last_checked": 1764118756.8635798,
+    "is_active": false
+  },
+  "https://playlist.fasttvcdn.com/pl/ykvm3f2fhokwxqsurp9xcg/alghad-plus/playlist.m3u8": {
+    "last_checked": 1764118756.5707707,
+    "is_active": true
+  },
+  "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8": {
+    "last_checked": 1764118756.8671021,
+    "is_active": true
+  },
+  "https://alfat7-q.com:5443/LiveApp/streams/434833549141598440488987.m3u8": {
+    "last_checked": 1764118757.3697915,
+    "is_active": false
+  },
+  "https://alfat7-q.com:5443/LiveApp/streams/986613792230697141226562.m3u8": {
+    "last_checked": 1764118757.2471874,
+    "is_active": true
+  },
+  "https://alfat7-q.com:5443/LiveApp/streams/515112551489055772942045.m3u8": {
+    "last_checked": 1764118757.3714623,
+    "is_active": false
+  },
+  "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8": {
+    "last_checked": 1764118756.5762382,
+    "is_active": true
+  },
+  "https://58cc65c534c67.streamlock.net/ctvchannel.tv/ctv.smil/playlist.m3u8": {
+    "last_checked": 1764118757.4260244,
+    "is_active": false
+  },
+  "https://alshoobtv.rp.tactivemedia.com/alshoobtv/live/playlist.m3u8": {
+    "last_checked": 1764118764.6967049,
+    "is_active": false
+  },
+  "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8": {
+    "last_checked": 1764118757.4714847,
+    "is_active": true
+  },
+  "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8": {
+    "last_checked": 1764118757.6105509,
+    "is_active": true
+  },
+  "https://9090video.mobtada.com/hls/stream.m3u8": {
+    "last_checked": 1764118757.7711434,
+    "is_active": true
+  },
+  "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8": {
+    "last_checked": 1764118757.987241,
+    "is_active": true
+  },
+  "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8": {
+    "last_checked": 1764118757.8369958,
+    "is_active": true
+  },
+  "https://5aafcc5de91f1.streamlock.net/ctvchannel.tv/ctv.smil/playlist.m3u8": {
+    "last_checked": 1764118757.8704028,
+    "is_active": true
+  },
+  "https://weyyak-live.akamaized.net/weyyak_ten_tv/index.m3u8": {
+    "last_checked": 1764118761.39829,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/0e524e1838ed411dad0a674d18e07914/eu-central-1/6415808954001/playlist_dvr.m3u8": {
+    "last_checked": 1764118758.5207605,
+    "is_active": false
+  },
+  "https://nogoumtv.nrpstream.com/hls/stream.m3u8": {
+    "last_checked": 1764118758.1003175,
+    "is_active": false
+  },
+  "https://shls-masr2-ak.akamaized.net/out/v1/f683685242b549f48ea8a5171e3e993a/index.m3u8": {
+    "last_checked": 1764118758.0882967,
+    "is_active": false
+  },
+  "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8": {
+    "last_checked": 1764118758.2640512,
+    "is_active": true
+  },
+  "https://rotana.hibridcdn.net/rotana/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118758.5602553,
+    "is_active": false
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pnc-drama/playlist.m3u8": {
+    "last_checked": 1764118761.2994657,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/3dc60bab470f4c9fbf00408ecb7c3d7a/eu-west-1/6057955906001/playlist_dvr.m3u8": {
+    "last_checked": 1764118758.8674529,
+    "is_active": false
+  },
+  "https://mbc1-enc.edgenextcdn.net/out/v1/d5036cabf11e45bf9d0db410ca135c18/index.m3u8": {
+    "last_checked": 1764118758.163826,
+    "is_active": true
+  },
+  "https://bcovlive-a.akamaihd.net/4109c7ba30fd4a44ad9afe917c67a8c8/eu-central-1/6415809151001/playlist.m3u8": {
+    "last_checked": 1764118759.0506523,
+    "is_active": true
+  },
+  "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8": {
+    "last_checked": 1764118758.5573194,
+    "is_active": true
+  },
+  "http://82.212.74.2:8000/live/7307.m3u8": {
+    "last_checked": 1764118759.3426583,
+    "is_active": true
+  },
+  "https://ghaasiflu.online/alhqeqa/index.m3u8": {
+    "last_checked": 1764118759.7183502,
+    "is_active": true
+  },
+  "https://194788.global.ssl.fastly.net/63c63697632705047ffda2da/live_d33349a0962a11ed907dd9e556777b63/rewind-14400.m3u8": {
+    "last_checked": 1764118759.8013887,
+    "is_active": false
+  },
+  "https://jmc-live.ercdn.net/alhaqiqa/alhaqiqa.m3u8": {
+    "last_checked": 1764118762.491659,
+    "is_active": false
+  },
+  "https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8": {
+    "last_checked": 1764118761.0557854,
+    "is_active": true
+  },
+  "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8": {
+    "last_checked": 1764118760.40864,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8": {
+    "last_checked": 1764118761.6345954,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8": {
+    "last_checked": 1764118761.6306608,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8": {
+    "last_checked": 1764118761.8143098,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8": {
+    "last_checked": 1764118761.8130653,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8": {
+    "last_checked": 1764118761.8023643,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8": {
+    "last_checked": 1764118761.9914985,
+    "is_active": true
+  },
+  "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8": {
+    "last_checked": 1764118762.1600635,
+    "is_active": true
+  },
+  "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8": {
+    "last_checked": 1764118762.1917708,
+    "is_active": true
+  },
+  "http://82.212.74.2:8000/live/7311.m3u8": {
+    "last_checked": 1764118762.1059577,
+    "is_active": true
+  },
+  "http://45.63.116.205/hls2/stream1.m3u8": {
+    "last_checked": 1764118762.303377,
+    "is_active": true
+  },
+  "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8": {
+    "last_checked": 1764118762.2392008,
+    "is_active": false
+  },
+  "http://45.63.116.205/hls4/stream1.m3u8": {
+    "last_checked": 1764118762.355312,
+    "is_active": true
+  },
+  "http://45.63.116.205/hls/stream1.m3u8": {
+    "last_checked": 1764118762.3722556,
+    "is_active": true
+  },
+  "http://45.63.116.205/hls3/stream1.m3u8": {
+    "last_checked": 1764118762.4198356,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-comedy/playlist.m3u8": {
+    "last_checked": 1764118762.4806967,
+    "is_active": true
+  },
+  "https://weyyak-live.akamaized.net/weyyak_roya/index.m3u8": {
+    "last_checked": 1764118762.9747477,
+    "is_active": false
+  },
+  "https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids-originals/playlist.m3u8": {
+    "last_checked": 1764118762.5552292,
+    "is_active": true
+  },
+  "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616": {
+    "last_checked": 1764118762.555235,
+    "is_active": false
+  },
+  "https://playlist.fasttvcdn.com/pl/a2le4pbpa6rpzv147haf4w/drama/playlist.m3u8": {
+    "last_checked": 1764118762.5410252,
+    "is_active": true
+  },
+  "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617": {
+    "last_checked": 1764118762.598658,
+    "is_active": false
+  },
+  "https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-kitchen/playlist.m3u8": {
+    "last_checked": 1764118762.598653,
+    "is_active": true
+  },
+  "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8": {
+    "last_checked": 1764118762.7363853,
+    "is_active": true
+  },
+  "https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8": {
+    "last_checked": 1764118762.8859346,
+    "is_active": true
+  },
+  "https://cdg8.edge.technocdn.com/daawahtv/live/playlist.m3u8": {
+    "last_checked": 1764118761.0226867,
+    "is_active": false
+  },
+  "https://live-hls-web-aja.getaj.net/AJA/index.m3u8": {
+    "last_checked": 1764118763.1309488,
+    "is_active": true
+  },
+  "https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8": {
+    "last_checked": 1764118763.2540429,
+    "is_active": true
+  },
+  "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8": {
+    "last_checked": 1764118763.3578234,
+    "is_active": false
+  },
+  "https://alarabyta.cdn.octivid.com/alaraby/smil:alaraby.stream.smil/chunklist.m3u8": {
+    "last_checked": 1764118765.6084561,
+    "is_active": false
+  },
+  "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8": {
+    "last_checked": 1764118763.5099375,
+    "is_active": false
+  },
+  "https://alarabyta.cdn.octivid.com/alaraby2n/smil:alaraby2n.stream.smil/chunklist.m3u8": {
+    "last_checked": 1764118765.607523,
+    "is_active": false
+  },
+  "https://royatv-live.daioncdn.net/royatv/royatv.m3u8": {
+    "last_checked": 1764118762.988852,
+    "is_active": true
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/al-jazeera/playlist.m3u8": {
+    "last_checked": 1764118766.1205513,
+    "is_active": false
+  },
+  "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8": {
+    "last_checked": 1764118764.793397,
+    "is_active": true
+  },
+  "https://live-hls-web-ajb.getaj.net/AJB/index.m3u8": {
+    "last_checked": 1764118766.3763433,
+    "is_active": false
+  },
+  "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8": {
+    "last_checked": 1764118764.8934016,
+    "is_active": true
+  },
+  "https://live-hls-web-ajd.getaj.net/AJD/index.m3u8": {
+    "last_checked": 1764118763.6797903,
+    "is_active": false
+  },
+  "https://live-hls-web-aje.getaj.net/AJE/index.m3u8": {
+    "last_checked": 1764118768.1910312,
+    "is_active": false
+  },
+  "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8": {
+    "last_checked": 1764118766.146211,
+    "is_active": true
+  },
+  "https://live-hls-v3-aje.getaj.net/AJE-V3/index.m3u8": {
+    "last_checked": 1764118765.0611997,
+    "is_active": false
+  },
+  "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8": {
+    "last_checked": 1764118766.4450603,
+    "is_active": true
+  },
+  "https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8": {
+    "last_checked": 1764118766.1447744,
+    "is_active": true
+  },
+  "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8": {
+    "last_checked": 1764118766.7702732,
+    "is_active": true
+  },
+  "https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8": {
+    "last_checked": 1764118766.7687805,
+    "is_active": true
+  },
+  "https://live-hls-web-ajm24-fa.getaj.net/AJM24/index.m3u8": {
+    "last_checked": 1764118766.4468908,
+    "is_active": true
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/al-jazeera-english/playlist.m3u8": {
+    "last_checked": 1764118767.1826186,
+    "is_active": false
+  },
+  "https://alaraby.cdn.octivid.com/alaraby2n/smil:alaraby2n.stream.smil/chunklist.m3u8": {
+    "last_checked": 1764118769.8274224,
+    "is_active": false
+  },
+  "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8": {
+    "last_checked": 1764118766.2612112,
+    "is_active": true
+  },
+  "https://d1cy85syyhvqz5.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/aljazeeraLive/AJE/index.m3u8": {
+    "last_checked": 1764118763.986997,
+    "is_active": true
+  },
+  "https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8": {
+    "last_checked": 1764118766.8736086,
+    "is_active": true
+  },
+  "https://alaraby.cdn.octivid.com/alaraby/smil:alaraby.stream.smil/chunklist.m3u8": {
+    "last_checked": 1764118769.8998377,
+    "is_active": false
+  },
+  "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8": {
+    "last_checked": 1764118767.0237355,
+    "is_active": true
+  },
+  "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8": {
+    "last_checked": 1764118767.0248976,
+    "is_active": true
+  },
+  "https://origin-cae-t482536.cdn.nextologies.com/6837800d47c40cb2/1544c5accd8e84d5ALA2306/playlist.m3u8": {
+    "last_checked": 1764118767.044141,
+    "is_active": true
+  },
+  "https://ffs3.gulfsat.com/hbc/index.m3u8": {
+    "last_checked": 1764118799.315173,
+    "is_active": false
+  },
+  "http://streaming.toutech.net:1935/live/mp4:jawharafm.sdp/playlist.m3u8": {
+    "last_checked": 1764118761.2740667,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass2hef/master.m3u8": {
+    "last_checked": 1764118767.469248,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass4cn/master.m3u8": {
+    "last_checked": 1764118767.2486424,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass5nnha/master.m3u8": {
+    "last_checked": 1764118767.2006998,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass1mhu/master.m3u8": {
+    "last_checked": 1764118767.4409237,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass6Shoof1/master.m3u8": {
+    "last_checked": 1764118767.314753,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass3vak/master.m3u8": {
+    "last_checked": 1764118767.442309,
+    "is_active": true
+  },
+  "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass6buzat/master.m3u8": {
+    "last_checked": 1764118767.3500376,
+    "is_active": true
+  },
+  "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8": {
+    "last_checked": 1764118767.7103724,
+    "is_active": true
+  },
+  "https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8": {
+    "last_checked": 1764118767.9875903,
+    "is_active": true
+  },
+  "https://shls-hadath-prod-dub.shahid.net/out/v1/0e1a306399c346faac4226aa0858f99b/index.m3u8": {
+    "last_checked": 1764118768.1283164,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8": {
+    "last_checked": 1764118767.8515172,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8": {
+    "last_checked": 1764118768.0059688,
+    "is_active": true
+  },
+  "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8": {
+    "last_checked": 1764118768.2021122,
+    "is_active": true
+  },
+  "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8": {
+    "last_checked": 1764118768.1272852,
+    "is_active": true
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8": {
+    "last_checked": 1764118768.0844872,
+    "is_active": true
+  },
+  "https://qatartv.akamaized.net/hls/live/2026573/qtv1/master.m3u8": {
+    "last_checked": 1764118767.584971,
+    "is_active": true
+  },
+  "https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8": {
+    "last_checked": 1764118768.2677124,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/0044dd4b001a466c941ad77b04a574a2/index.m3u8": {
+    "last_checked": 1764118767.9768863,
+    "is_active": true
+  },
+  "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8": {
+    "last_checked": 1764118767.5586433,
+    "is_active": true
+  },
+  "https://mn-nl.mncdn.com/khalij/khalij/playlist.m3u8": {
+    "last_checked": 1764118768.599735,
+    "is_active": true
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8": {
+    "last_checked": 1764118768.585029,
+    "is_active": true
+  },
+  "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8": {
+    "last_checked": 1764118768.367178,
+    "is_active": true
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8": {
+    "last_checked": 1764118768.6201298,
+    "is_active": true
+  },
+  "http://m.live.net.sa:1935/live/quran/playlist.m3u8": {
+    "last_checked": 1764118768.5728488,
+    "is_active": false
+  },
+  "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8": {
+    "last_checked": 1764118768.6736643,
+    "is_active": true
+  },
+  "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8": {
+    "last_checked": 1764118768.8586655,
+    "is_active": false
+  },
+  "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8": {
+    "last_checked": 1764118768.7905953,
+    "is_active": true
+  },
+  "http://m.live.net.sa:1935/live/quran/gmswf.m3u8": {
+    "last_checked": 1764118768.5497642,
+    "is_active": false
+  },
+  "https://sbc-prod-dub-enc.edgenextcdn.net/out/v1/b09bbb8d9b684763be4211b088168de7/index.m3u8": {
+    "last_checked": 1764118769.2890499,
+    "is_active": true
+  },
+  "https://shls-asharq-prod-dub.shahid.net/out/v1/3b6b4902cf8747a28619411239584002/index.m3u8": {
+    "last_checked": 1764118769.2475443,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/0b75ef0a49e24704a4ca023d3a82c2df/ap-south-1/6203311941001/playlist.m3u8": {
+    "last_checked": 1764118769.6007214,
+    "is_active": true
+  },
+  "https://bcovlive-a.akamaihd.net/ed81ac1118414d4fa893d3a83ccec9be/eu-central-1/6203311941001/playlist.m3u8": {
+    "last_checked": 1764118769.514571,
+    "is_active": true
+  },
+  "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8": {
+    "last_checked": 1764118768.7827132,
+    "is_active": true
+  },
+  "https://asharq-prod-dub-enc.edgenextcdn.net/out/v1/3b6b4902cf8747a28619411239584002/index.m3u8": {
+    "last_checked": 1764118769.5001507,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8": {
+    "last_checked": 1764118769.122332,
+    "is_active": true
+  },
+  "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8": {
+    "last_checked": 1764118769.2161665,
+    "is_active": true
+  },
+  "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8": {
+    "last_checked": 1764118769.217521,
+    "is_active": true
+  },
+  "https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8": {
+    "last_checked": 1764118769.7019231,
+    "is_active": true
+  },
+  "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8": {
+    "last_checked": 1764118769.6237879,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/948c54279b594944adde578c95f1d7d1/index.m3u8": {
+    "last_checked": 1764118769.9169643,
+    "is_active": true
+  },
+  "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8": {
+    "last_checked": 1764118769.9118075,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/97427be47b79457b9ca245e22a8db23a/index.m3u8": {
+    "last_checked": 1764118770.1603696,
+    "is_active": false
+  },
+  "https://big-time-plus-enc.edgenextcdn.net/out/v1/c885383fb76943c98fa223e7fd08b125/index.m3u8": {
+    "last_checked": 1764118770.1720967,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/ea4275b6dc0840c198c17f6dc6f1ec49/index.m3u8": {
+    "last_checked": 1764118770.1591074,
+    "is_active": true
+  },
+  "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8": {
+    "last_checked": 1764118769.9806745,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/playlist.m3u8": {
+    "last_checked": 1764118770.2543051,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/08eca926a78a41339b8010c882410307/index.m3u8": {
+    "last_checked": 1764118770.4544284,
+    "is_active": true
+  },
+  "https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8": {
+    "last_checked": 1764118770.3947618,
+    "is_active": true
+  },
+  "https://shls-live-mood-ak.akamaized.net/out/v1/8e2419c6c7494dbba478be025af490ee/index.m3u8": {
+    "last_checked": 1764118770.3120396,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8": {
+    "last_checked": 1764118770.2556436,
+    "is_active": true
+  },
+  "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8": {
+    "last_checked": 1764118770.2713094,
+    "is_active": true
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/m-plus/playlist.m3u8": {
+    "last_checked": 1764118773.4857643,
+    "is_active": false
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/46079e838e65490c8299f902a7731168/index.m3u8": {
+    "last_checked": 1764118770.5439482,
+    "is_active": true
+  },
+  "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8": {
+    "last_checked": 1764118770.6634045,
+    "is_active": true
+  },
+  "https://shls-mbcplusdrama-prod-dub.shahid.net/out/v1/97ca0ce6fc6142f4b14c0a694af59eab/index.m3u8": {
+    "last_checked": 1764118770.4271328,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/f6d718e841f8442f8374de47f18c93a7/index.m3u8": {
+    "last_checked": 1764118770.6913092,
+    "is_active": true
+  },
+  "https://mbcplusdrama-prod-dub-enc.edgenextcdn.net/out/v1/97ca0ce6fc6142f4b14c0a694af59eab/index.m3u8": {
+    "last_checked": 1764118770.4529915,
+    "is_active": true
+  },
+  "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8": {
+    "last_checked": 1764118770.669062,
+    "is_active": true
+  },
+  "https://shls-panoramafm-prod-dub.shahid.net/out/v1/66262e420d824475aaae794dc2d69f14/index.m3u8": {
+    "last_checked": 1764118770.7772222,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/0ef83323c0374a1187c182645db2a45f/index.m3u8": {
+    "last_checked": 1764118770.9471216,
+    "is_active": true
+  },
+  "https://bcovlive-a.akamaihd.net/9527a892aeaf43019fd9eeb77ad1516e/eu-central-1/6057955906001/playlist.m3u8": {
+    "last_checked": 1764118771.2581522,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/0debf5648e584e5fb795c3611c5c0252/eu-central-1/6057955906001/playlist.m3u8": {
+    "last_checked": 1764118774.4164562,
+    "is_active": false
+  },
+  "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8": {
+    "last_checked": 1764118771.0408945,
+    "is_active": true
+  },
+  "https://thaqafeyyah-ak.akamaized.net/out/v1/f6851f68ada94f82ae6b64a441eb5ab1/index.m3u8": {
+    "last_checked": 1764118771.190833,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8": {
+    "last_checked": 1764118771.0180206,
+    "is_active": true
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/rotana-aflam-plus/playlist.m3u8": {
+    "last_checked": 1764118774.0559382,
+    "is_active": false
+  },
+  "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8": {
+    "last_checked": 1764118770.8656247,
+    "is_active": true
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/90143f040feb40589d18c57863d9e829/index.m3u8": {
+    "last_checked": 1764118771.4476702,
+    "is_active": true
+  },
+  "https://shls-live-event2-prod-dub.shahid.net/out/v1/0456ede1a39145d98b3d8c8062ddc998/index.m3u8": {
+    "last_checked": 1764118771.286891,
+    "is_active": false
+  },
+  "https://shls-live-mood-ak.akamaized.net/out/v1/90143f040feb40589d18c57863d9e829/index.m3u8": {
+    "last_checked": 1764118771.4368806,
+    "is_active": true
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8": {
+    "last_checked": 1764118771.2834785,
+    "is_active": true
+  },
+  "https://rotana.hibridcdn.net/rotana/risala_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.5232918,
+    "is_active": false
+  },
+  "https://al-ekhbaria-prod-dub.shahid.net/out/v1/ef87956651694f4ba2ccc16e852dbb95/index.m3u8": {
+    "last_checked": 1764118771.5704277,
+    "is_active": true
+  },
+  "https://rotana.hibridcdn.net/rotana/comedy_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.5609527,
+    "is_active": false
+  },
+  "https://rotana.hibridcdn.net/rotana/drama_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.574913,
+    "is_active": false
+  },
+  "https://rotana.hibridcdn.net/rotana/classical_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.5490224,
+    "is_active": false
+  },
+  "https://rotana.hibridcdn.net/rotana/clip_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.5362053,
+    "is_active": false
+  },
+  "https://rotana.hibridcdn.net/rotana/lbc_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.5879273,
+    "is_active": false
+  },
+  "https://rotana.hibridcdn.net/rotana/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.6099815,
+    "is_active": false
+  },
+  "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8": {
+    "last_checked": 1764118771.0910804,
+    "is_active": true
+  },
+  "https://rotana.hibridcdn.net/rotana/cinema_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118771.6008477,
+    "is_active": false
+  },
+  "https://d3g87jnubafe6a.cloudfront.net/out/v1/1fa0fb3c8dec402994a6f7a7f6492b82/index.m3u8": {
+    "last_checked": 1745902217.8662636,
+    "is_active": false
+  },
+  "https://shls-live-enc.edgenextcdn.net/out/v1/bba3ef00b71b470fa955d93a9ca8c277/index.m3u8": {
+    "last_checked": 1764118771.7686338,
+    "is_active": true
+  },
+  "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8": {
+    "last_checked": 1764118771.6149464,
+    "is_active": true
+  },
+  "https://d3o3cim6uzorb4.cloudfront.net/out/v1/0965e4d7deae49179172426cbfb3bc5e/index.m3u8": {
+    "last_checked": 1745902218.174289,
+    "is_active": true
+  },
+  "https://video.yementdy.tv/hls/yementoday.m3u8": {
+    "last_checked": 1764118771.9187486,
+    "is_active": true
+  },
+  "http://95.216.180.111:1935/live/10/playlist.m3u8": {
+    "last_checked": 1745902218.2813356,
+    "is_active": true
+  },
+  "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8": {
+    "last_checked": 1764118771.8093762,
+    "is_active": true
+  },
+  "https://shls-masr-prod-dub.shahid.net/out/v1/d5036cabf11e45bf9d0db410ca135c18/index.m3u8": {
+    "last_checked": 1745902218.3002248,
+    "is_active": true
+  },
+  "https://shls-masr2-prod-dub.shahid.net/out/v1/f683685242b549f48ea8a5171e3e993a/index.m3u8": {
+    "last_checked": 1745902218.3593636,
+    "is_active": true
+  },
+  "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8": {
+    "last_checked": 1764118771.8163667,
+    "is_active": true
+  },
+  "https://starmenajo.com/hls/yemenshabab/index.m3u8": {
+    "last_checked": 1764118772.1802194,
+    "is_active": true
+  },
+  "https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist.m3u8": {
+    "last_checked": 1745902218.1900814,
+    "is_active": true
+  },
+  "https://cdn3.wowza.com/5/TDJ0aWNkNXFxWWta/angeltvcloud/ngrp:angelafrica_all/playlist.m3u8": {
+    "last_checked": 1745902218.487632,
+    "is_active": false
+  },
+  "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8": {
+    "last_checked": 1745902218.552978,
+    "is_active": true
+  },
+  "https://cdn3.wowza.com/5/TDJ0aWNkNXFxWWta/angeltvcloud/ngrp:angelarabia_all/playlist.m3u8": {
+    "last_checked": 1745902218.570379,
+    "is_active": false
+  },
+  "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8": {
+    "last_checked": 1764118772.5923598,
+    "is_active": true
+  },
+  "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8": {
+    "last_checked": 1745902218.2479112,
+    "is_active": false
+  },
+  "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8": {
+    "last_checked": 1745902218.8464863,
+    "is_active": true
+  },
+  "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8": {
+    "last_checked": 1745902218.8404377,
+    "is_active": true
+  },
+  "https://video-auth4.iol.pt/live_tvi_africa/live_tvi_africa/edge_servers/tviafrica-480p/playlist.m3u8": {
+    "last_checked": 1745902219.193998,
+    "is_active": true
+  },
+  "https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8": {
+    "last_checked": 1745902220.0837233,
+    "is_active": true
+  },
+  "https://edge12.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8": {
+    "last_checked": 1745902219.688351,
+    "is_active": true
+  },
+  "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd": {
+    "last_checked": 1745902219.688356,
+    "is_active": false
+  },
+  "https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.mpd": {
+    "last_checked": 1745902219.68836,
+    "is_active": false
+  },
+  "https://vo-live-media.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel1/HLS/index.m3u8": {
+    "last_checked": 1745902219.1818874,
+    "is_active": true
+  },
+  "http://ott-cdn.ucom.am/s23/index.m3u8": {
+    "last_checked": 1745902221.049941,
+    "is_active": true
+  },
+  "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8": {
+    "last_checked": 1745902220.1065142,
+    "is_active": true
+  },
+  "https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8": {
+    "last_checked": 1745902220.275686,
+    "is_active": true
+  },
+  "https://edge17.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8": {
+    "last_checked": 1745902219.8356361,
+    "is_active": true
+  },
+  "https://webstreaming.viewmedia.tv/web_006/Stream/playlist.m3u8": {
+    "last_checked": 1745902221.5229578,
+    "is_active": false
+  },
+  "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8": {
+    "last_checked": 1745902220.298379,
+    "is_active": true
+  },
+  "https://streaming1.medi1tv.com/live/smil:medi1fr.smil/playlist.m3u8": {
+    "last_checked": 1745902221.122087,
+    "is_active": true
+  },
+  "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8": {
+    "last_checked": 1764118772.9273694,
+    "is_active": true
+  },
+  "https://rakuten-africanews-1-dk.samsung.wurl.tv/manifest/playlist.m3u8": {
+    "last_checked": 1745902221.886684,
+    "is_active": false
+  },
+  "http://185.234.111.229:8000/play/a002": {
+    "last_checked": 1745902221.5011194,
+    "is_active": false
+  },
+  "https://streaming1.medi1tv.com/live/smil:medi1ar.smil/playlist.m3u8": {
+    "last_checked": 1745902221.1535697,
+    "is_active": true
+  },
+  "https://rakuten-africanews-2-lu.samsung.wurl.tv/manifest/playlist.m3u8": {
+    "last_checked": 1745902222.2356997,
+    "is_active": false
+  },
+  "https://d1j4r34gq3qw9y.cloudfront.net/out/v1/96804f3a14864641a21c25e8ca9afb74/index.m3u8": {
+    "last_checked": 1745902221.624047,
+    "is_active": true
+  },
+  "https://stream.skynewsarabia.com/ott/ott.m3u8": {
+    "last_checked": 1745902221.345286,
+    "is_active": true
+  },
+  "https://stream.skynewsarabia.com/vertical/vertical.m3u8": {
+    "last_checked": 1745902221.8113825,
+    "is_active": true
+  },
+  "https://goccn.cloud/hls/amanitv/index.m3u8": {
+    "last_checked": 1745902222.408048,
+    "is_active": true
+  },
+  "https://streamer3.premio.link/alqamar/playlist.m3u8": {
+    "last_checked": 1745902222.2075143,
+    "is_active": true
+  },
+  "http://45.88.92.3/tr3_MTVHits_SD/index.m3u8?token=test": {
+    "last_checked": 1745902222.235705,
+    "is_active": false
+  },
+  "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8": {
+    "last_checked": 1745902222.0804617,
+    "is_active": true
+  },
+  "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8": {
+    "last_checked": 1745902222.6340277,
+    "is_active": true
+  },
+  "https://rohls.pmc.live/hls/stream.m3u8": {
+    "last_checked": 1745902222.8975782,
+    "is_active": true
+  },
+  "https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8": {
+    "last_checked": 1745902223.0355215,
+    "is_active": true
+  },
+  "https://stream.az-multimedia.com:3793/live/foryoutvlive.m3u8": {
+    "last_checked": 1745902223.6364274,
+    "is_active": false
+  },
+  "https://origin3.afxp.telemedia.co.za/PremiumFree/romanza/playlist.m3u8": {
+    "last_checked": 1745902224.1300137,
+    "is_active": false
+  },
+  "https://bloomberg.com/media-manifest/streams/eu-event.m3u8": {
+    "last_checked": 1745902223.219771,
+    "is_active": true
+  },
+  "http://fl3.moveonjoy.com/Curiosity_Stream/index.m3u8": {
+    "last_checked": 1745902224.0234718,
+    "is_active": false
+  },
+  "https://edge66.magictvbox.com/liveApple/MBC_2/index.m3u8": {
+    "last_checked": 1745902224.1473055,
+    "is_active": true
+  },
+  "https://shls-mbcbollywood-prod-dub.shahid.net/out/v1/a79c9d7ef2a64a54a64d5c4567b3462a/index.m3u8": {
+    "last_checked": 1745902224.187986,
+    "is_active": true
+  },
+  "https://weyyak-live.akamaized.net/weyyak_zee_aflam/index.m3u8": {
+    "last_checked": 1745902224.153079,
+    "is_active": true
+  },
+  "https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8": {
+    "last_checked": 1745902225.3263361,
+    "is_active": false
+  },
+  "https://cnbc-live.akamaized.net/cnbc/master.m3u8": {
+    "last_checked": 1745902224.0203345,
+    "is_active": true
+  },
+  "https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8": {
+    "last_checked": 1745902224.3452013,
+    "is_active": true
+  },
+  "https://shls-masr-prod-dub.shahid.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8": {
+    "last_checked": 1745902224.3233488,
+    "is_active": true
+  },
+  "https://tbn-jw.cdn.vustreams.com/live/tbn-africa/live.isml/master.m3u8": {
+    "last_checked": 1745902225.0058472,
+    "is_active": false
+  },
+  "https://weyyak-live.akamaized.net/weyyak_zee_alwan/index.m3u8": {
+    "last_checked": 1745902224.597928,
+    "is_active": true
+  },
+  "https://mbc1-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8": {
+    "last_checked": 1745902224.5521948,
+    "is_active": true
+  },
+  "https://5be2f59e715dd.streamlock.net/CNBC/smil:CNBCSandton.smil/playlist.m3u8": {
+    "last_checked": 1745902224.8522015,
+    "is_active": true
+  },
+  "https://shls-mbc5-prod-dub.shahid.net/out/v1/2720564b6a4641658fdfb6884b160da2/index.m3u8": {
+    "last_checked": 1745902224.493348,
+    "is_active": true
+  },
+  "http://livevideo.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8": {
+    "last_checked": 1745902225.0840619,
+    "is_active": false
+  },
+  "https://hls.pmchd.live/hls/stream.m3u8": {
+    "last_checked": 1745902225.401854,
+    "is_active": false
+  },
+  "https://vo-live.cdb.cdn.orange.com/Content/Channel/NationalGeographicHDChannel/HLS/index.m3u8": {
+    "last_checked": 1745902224.9441042,
+    "is_active": true
+  },
+  "https://shls-wanasah-prod-dub.shahid.net/out/v1/c84ef3128e564b74a6a796e8b6287de6/index.m3u8": {
+    "last_checked": 1745902223.0538888,
+    "is_active": true
+  },
+  "https://fl1002.bozztv.com/ga-almasriya/index.m3u8": {
+    "last_checked": 1759107418.2298646,
+    "is_active": false
+  },
+  "https://fl1002.bozztv.com/ga-alhayah/tracks-v1a1/mono.m3u8": {
+    "last_checked": 1759107418.6155477,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/0c223ac0a9d34b30b100cb92ee83b70a/us-west-2/6057955906001/playlist.m3u8": {
+    "last_checked": 1762650118.8660004,
+    "is_active": false
+  },
+  "https://fl1002.bozztv.com/ga-elmehwar/tracks-v1a1/mono.m3u8": {
+    "last_checked": 1759107418.5558188,
+    "is_active": false
+  },
+  "https://fl1002.bozztv.com/ga-cbcdrama/index.m3u8": {
+    "last_checked": 1759107418.5930223,
+    "is_active": false
+  },
+  "https://bcovlive-a.akamaihd.net/ba3169004d40484b9ff29e194964c9e8/eu-west-1/6057955906001/playlist.m3u8": {
+    "last_checked": 1762650118.8993945,
+    "is_active": false
+  },
+  "https://fl1002.bozztv.com/ga-dmcdrama/index.m3u8": {
+    "last_checked": 1759107418.6300163,
+    "is_active": false
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8": {
+    "last_checked": 1764118772.5007746,
+    "is_active": true
+  },
+  "https://bcovlive-a.akamaihd.net/753a1f2c951b4fb3914f30e1deb147d8/us-west-2/6057955906001/playlist.m3u8": {
+    "last_checked": 1762650119.4292662,
+    "is_active": false
+  },
+  "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pnc-drama/master.m3u8": {
+    "last_checked": 1764118772.695535,
+    "is_active": true
+  },
+  "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8": {
+    "last_checked": 1764118772.7220337,
+    "is_active": false
+  },
+  "https://play.tactivemedia.com/memfs/c5919b97-5329-4b84-91b2-613c6ed9953e.m3u8": {
+    "last_checked": 1764118772.2070599,
+    "is_active": true
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119196/alkaherawalnas2/playlist.m3u8": {
+    "last_checked": 1762650118.5787082,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119196/alshams/playlist.m3u8": {
+    "last_checked": 1762650118.6109827,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06m": {
+    "last_checked": 1764118771.9187539,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/alhayathd/playlist.m3u8": {
+    "last_checked": 1762650118.6064794,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06o": {
+    "last_checked": 1764118772.1802244,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120757/egyptiantvhd/playlist.m3u8": {
+    "last_checked": 1762650118.8718274,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/elmehwar/playlist.m3u8": {
+    "last_checked": 1762650118.8955648,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119196/aloula/playlist.m3u8": {
+    "last_checked": 1762650118.9158363,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/ten/playlist.m3u8": {
+    "last_checked": 1762650118.9268506,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119196/alwathaeqyia/playlist.m3u8": {
+    "last_checked": 1762650118.9484851,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06n": {
+    "last_checked": 1764118772.500779,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06s": {
+    "last_checked": 1764118772.5007823,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06q": {
+    "last_checked": 1764118772.500785,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/dmcdrama/playlist.m3u8": {
+    "last_checked": 1762650118.9906929,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/ondrama/playlist.m3u8": {
+    "last_checked": 1762650118.9890633,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/sadaalbaladdrama/playlist.m3u8": {
+    "last_checked": 1762650119.0198874,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120913/alfathal3amh/playlist.m3u8": {
+    "last_checked": 1762650119.15119,
+    "is_active": false
+  },
+  "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8": {
+    "last_checked": 1764118772.502605,
+    "is_active": true
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120686/mesat2/playlist.m3u8": {
+    "last_checked": 1762650119.1091383,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120757/alhadathalyoum/playlist.m3u8": {
+    "last_checked": 1762650119.156901,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119197/cbcextranews/playlist.m3u8": {
+    "last_checked": 1762650119.1655912,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a06p": {
+    "last_checked": 1764118772.5026102,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119198/alnilenews/playlist.m3u8": {
+    "last_checked": 1762650119.1898074,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/alhayatcinema/playlist.m3u8": {
+    "last_checked": 1762650119.2689948,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119198/mix/playlist.m3u8": {
+    "last_checked": 1762650119.2215958,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/misralzera3eya/playlist.m3u8": {
+    "last_checked": 1762650119.2537234,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/nileculture/playlist.m3u8": {
+    "last_checked": 1762650119.2657778,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/sadaalbalad/playlist.m3u8": {
+    "last_checked": 1762650119.2922637,
+    "is_active": false
+  },
+  "http://213.57.91.138:8000/play/a05u": {
+    "last_checked": 1764118772.722039,
+    "is_active": false
+  },
+  "https://viamotionhsi.netplus.ch/live/eds/almasriyah/browser-HLS8/almasriyah.m3u8": {
+    "last_checked": 1764118772.756009,
+    "is_active": true
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119197/almasriya/playlist.m3u8": {
+    "last_checked": 1762650118.5798662,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/alnahardrama/playlist.m3u8": {
+    "last_checked": 1762650118.963188,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/10010/dvr/hls/dmc/playlist.m3u8": {
+    "last_checked": 1763772997.9373302,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119196/alqaheranews/playlist.m3u8": {
+    "last_checked": 1763772997.9675865,
+    "is_active": false
+  },
+  "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120977/onehd/playlist.m3u8": {
+    "last_checked": 1763772998.055006,
+    "is_active": false
+  }
+}
