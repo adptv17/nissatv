@@ -1,0 +1,26 @@
+{
+    "versionCode": 1,
+    "versionName": "v1",
+    "changelog": [
+        "ADPTV as default playlist",
+        "app in landscape mode",
+        "ffmpeg libs",
+        "optimize prebuffer",
+        "change player layout",
+        "and more.."
+    ],
+    "downloadUrl": "https://github.com/<username>/<repo>/releases/download/v1/adptv_v1.apk"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
